@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace USER.Properties {
+namespace USERS_WINDOW.Properties {
     using System;
     
     

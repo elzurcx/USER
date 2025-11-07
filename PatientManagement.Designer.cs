@@ -2,7 +2,7 @@
 using System.Drawing;
 using System.Windows.Forms;
 
-namespace USER
+namespace USERS_WINDOW
 {
     partial class PatientManagement
     {

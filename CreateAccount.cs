@@ -2,7 +2,7 @@
 using System.Windows.Forms;
 using MySql.Data.MySqlClient;
 
-namespace USER
+namespace USERS_WINDOW
 {
     public partial class CreateAccount : Form
     {

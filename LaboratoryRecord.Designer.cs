@@ -1,4 +1,4 @@
-﻿namespace USER
+﻿namespace USERS_WINDOW
 {
     partial class LaboratoryRecord
     {
